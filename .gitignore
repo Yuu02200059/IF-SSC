@@ -35,11 +35,7 @@ ENV/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Dataset (大型数据文件通常不上传到Git)
-Dataset/*.mat
 
-# Results (如果需要保留历史结果可以注释掉这一行)
-results/*.csv
 
 # OS
 .DS_Store
